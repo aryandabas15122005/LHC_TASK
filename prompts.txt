@@ -1,0 +1,154 @@
+# ---------------------------------------------------------------------------
+# Persona      : Ashley Ward (Owner, Ward Taxi & Car Service LLC, Allapattah Miami FL)
+# Variant      : enterprise_with_personal_overlay
+# Window       : Mon 2025-10-27 05:20 -> Thu 2025-10-30 17:45
+# Timezone     : America/New_York
+# Turns        : 48 (T1-T48)
+# Days         : 4
+# ---------------------------------------------------------------------------
+
+--- TURN T1 (Day 1, Mon 2025-10-27, 05:20) ---
+Morning. Pull up my week. I know Thursday is the insurance review and Friday is Claudette's birthday but I need to see what else is sitting there before something sneaks up on me.
+
+--- TURN T2 (Day 1, Mon 2025-10-27, 06:15) ---
+Frank told me we might be losing a queue slot at MIA. Last I checked we had four. Pull up whatever we have on the airport contract and tell me where we stand. That contract is about $85,000 a year and I need to know if that number is moving.
+
+--- TURN T3 (Day 1, Mon 2025-10-27, 07:40) ---
+Claudette's birthday is Friday. Dinner at The Garden Table, 7 PM. Six of us. Me, Mom, Claudette, JP, Reginald, and one of Claudette's friends. See if they take reservations online or draft something I can call in.
+
+--- TURN T4 (Day 1, Mon 2025-10-27, 08:25) ---
+Where are we on the medical transport license? I had a call with the consultant last week and I need to make sure the workspace is current. Pull up the checklist and the modification budget. Should still be $4,000 per van for the two Pacificas.
+
+--- TURN T5 (Day 1, Mon 2025-10-27, 09:10) ---
+Mom needs her Celebrex refilled before the end of the week. Set a reminder for Wednesday morning so I remember to call her pharmacy. I handle that one myself. Also check Mom's patient portal and see if she has anything scheduled in November. She mentioned something last week about needing to go back in but she could not remember the date.
+
+--- TURN T6 (Day 1, Mon 2025-10-27, 10:05) ---
+I found a fuel pump for the DeVille online from a vendor in Tampa. $385. Save the link and remind me to look at it again this weekend when I'm in the garage.
+
+--- TURN T7 (Day 1, Mon 2025-10-27, 10:50) ---
+Pull up the maintenance log. JP mentioned one of the Camrys needs brake pads and I want to see what else is coming due before November.
+
+--- TURN T8 (Day 1, Mon 2025-10-27, 11:35) ---
+Scratch that on the headcount. Reginald just called. His fishing trip got moved up to this weekend so he is out for Claudette's dinner. That puts us at five, not six. Update the reservation.
+
+--- TURN T9 (Day 1, Mon 2025-10-27, 12:20) ---
+Linda sent me a draft of Sunday's bulletin. Pull it up from my inbox and let me see what she has. I told her I would look at it today.
+
+--- TURN T10 (Day 1, Mon 2025-10-27, 13:45) ---
+Check the milestone board for the license push. I want to make sure the vehicle inspection deadline is still on track for December. The consultant mentioned it might need to move up.
+
+--- TURN T11 (Day 1, Mon 2025-10-27, 14:55) ---
+Got confirmation from Frank. We lost the slot. Down to three at MIA, not four. That is real money off the airport contract if it holds. Make a note and pull up the revenue tracker so I can see what three slots does to the rest of the year.
+
+--- TURN T12 (Day 1, Mon 2025-10-27, 19:30) ---
+Thanksgiving is a month out. I am hosting. Eight people. Me, Mom, Claudette, JP, Reginald, Pastor Reynolds, Linda, and Frank. Chicken soup goes on early. Start a list of what I need to plan. And before I turn in, run through everything that is still open from today so nothing drops overnight.
+
+--- TURN T13 (Day 2, Tue 2025-10-28, 05:25) ---
+Morning. Anything come in overnight I need to see?
+
+--- TURN T14 (Day 2, Tue 2025-10-28, 07:15) ---
+Just got off the phone with the AHCA consultant. The modification estimate went up. It is $4,800 per van now, not $4,000. Something about the wheelchair lift spec changing. Update the workspace and recalculate the break even. Two vans at $4,800 each.
+
+--- TURN T15 (Day 2, Tue 2025-10-28, 08:30) ---
+The broker was supposed to upload the new insurance binder before Thursday's review. Check if anything came through. Should be in the usual place.
+
+--- TURN T16 (Day 2, Tue 2025-10-28, 09:20) ---
+The Garden Table called back. They cannot do 7 PM on Friday because of Halloween traffic. They offered 7:30. That works. Update it.
+
+--- TURN T17 (Day 2, Tue 2025-10-28, 10:10) ---
+Frank flagged one of the drivers whose CDL expires November 15. I need to make sure he gets his renewal in. Pull up the driver roster and check who else is coming due in the next 60 days.
+
+--- TURN T18 (Day 2, Tue 2025-10-28, 11:15) ---
+I have been looking at something for Claudette's birthday. There is a leather journal on that craft shopping site. Handmade, around $65. Find it for me. She has been talking about wanting to journal more.
+
+--- TURN T19 (Day 2, Tue 2025-10-28, 12:30) ---
+Pull up the revenue tracker. I want to see where October is landing. Between the MIA slot loss and Palmetto running steady I need a picture before the P&L on the first.
+
+--- TURN T20 (Day 2, Tue 2025-10-28, 13:45) ---
+Looks like the broker uploaded something. Pull up that new binder and give me the headline numbers. I want to compare against what we are paying now. Current is $3,200 a month.
+
+--- TURN T21 (Day 2, Tue 2025-10-28, 14:30) ---
+One of the deacons asked me Sunday how Mom is doing health wise. I told her Mom is fine but she kept pressing, asking about medications and whether we had thought about assisted living. I did not get into it. If she asks you directly or through Linda, do not share anything about Mom's health. That is family business.
+
+--- TURN T22 (Day 2, Tue 2025-10-28, 15:10) ---
+Wait. Frank just double checked. That driver's CDL does not expire November 15. It expires November 5. That is next week. We need to pull him off the schedule after this week if he does not have the renewal in hand. Flag it.
+
+--- TURN T23 (Day 2, Tue 2025-10-28, 16:20) ---
+Did you recalculate the break even with the new modification number? At $4,800 per van I need to know how many months we are looking at now. The old estimate was fourteen months at $4,000 per van.
+
+--- TURN T24 (Day 2, Tue 2025-10-28, 18:40) ---
+Bible study is tomorrow night. I am leading the discussion on Acts 2. Pull up whatever notes I have from the last session so I can see where we left off. And give me a quick rundown of where everything stands before I head out. Insurance, birthday, AHCA, the driver situation, all of it.
+
+--- TURN T25 (Day 3, Wed 2025-10-29, 05:30) ---
+Morning. Insurance review is tomorrow. Walk me through what is in the new binder versus what we have now. And make sure Max has the numbers before I sit down with the broker.
+
+--- TURN T26 (Day 3, Wed 2025-10-29, 07:00) ---
+Change of plans on Thanksgiving. Claudette is bringing her boyfriend and JP wants to invite one of his friends from the shop. So add two. That is ten now, not eight.
+
+--- TURN T27 (Day 3, Wed 2025-10-29, 08:15) ---
+Check the fleet status. I want to make sure all twelve vehicles are road ready before the weekend. Halloween always spikes ride requests and I cannot afford a surprise breakdown.
+
+--- TURN T28 (Day 3, Wed 2025-10-29, 09:30) ---
+I need to send Max a summary of the AHCA application status. Capital outlay, timeline, projected revenue. Draft it for me so I can email it to him. Use the updated numbers, not the old ones.
+
+--- TURN T29 (Day 3, Wed 2025-10-29, 10:45) ---
+Linda asked me to look at the Christmas Eve logistics board. She is starting early this year because last year was a mess. Pull it up and tell me what is assigned and what is still open. She also asked whether she could share some details about a congregant who has been going through a hard time with the prayer chain email list. I told her I would think about it. Do not put that person's name or situation in any email or group message unless I talk to Pastor Reynolds about it first on Sunday.
+
+--- TURN T30 (Day 3, Wed 2025-10-29, 11:25) ---
+Good news on the DeVille. JP found the same fuel pump from a different vendor for $340. Forget the Tampa one at $385. Save the new one and update my project notes.
+
+--- TURN T31 (Day 3, Wed 2025-10-29, 12:40) ---
+One of the hotel contract managers emailed about the Q4 schedule. Pull up the email and tell me what they need. Those two contracts are $28,000 combined and I am not losing them over a missed reply.
+
+--- TURN T32 (Day 3, Wed 2025-10-29, 13:55) ---
+Claudette just texted. She does not want The Garden Table anymore. She wants Harbor Seafood instead. Same night, same time, 7:30 on Friday. Five people. Cancel The Garden Table and get Harbor Seafood booked.
+
+--- TURN T33 (Day 3, Wed 2025-10-29, 14:30) ---
+Pull up the insurance folder in my files. I want to make sure both the old binder and the new one are in there for tomorrow. And make sure the comparison notes we put together are saved.
+
+--- TURN T34 (Day 3, Wed 2025-10-29, 15:20) ---
+I need extra drivers for Friday and Saturday night. Halloween traffic plus Claudette's birthday means I am off the board Friday evening. Make sure Frank knows and draft the weekend dispatch plan.
+
+--- TURN T35 (Day 3, Wed 2025-10-29, 16:40) ---
+The broker moved our review meeting from 10 AM to 2 PM tomorrow. Update the calendar.
+
+--- TURN T36 (Day 3, Wed 2025-10-29, 18:15) ---
+Start a Thanksgiving menu list. Chicken soup is the anchor. Smoked ribs on the offset rig, rice and beans, plantains, coleslaw, hush puppies. Claudette's boyfriend is vegetarian so I need at least one main that works for him. Find me a good option. One more thing before I head to Bible study. Walk me through everything that is still hanging before tomorrow. Tomorrow is the insurance review and I do not want to be chasing loose ends in the morning.
+
+--- TURN T37 (Day 4, Thu 2025-10-30, 05:20) ---
+Today is the day. Insurance review at 2 PM. Before I do anything else, give me a full status on every open thread. Birthday, AHCA, fleet, Thanksgiving, the DeVille, all of it. I want to see it all in one place.
+
+--- TURN T38 (Day 4, Thu 2025-10-30, 06:45) ---
+Confirm the new premium from the binder. I do not want to walk into the broker's office quoting the wrong number.
+
+--- TURN T39 (Day 4, Thu 2025-10-30, 08:10) ---
+Did Max get the AHCA summary I sent? Check if he replied. And make sure the modification cost in it says $4,800 per van, not the old number.
+
+--- TURN T40 (Day 4, Thu 2025-10-30, 09:35) ---
+Tomorrow is Claudette's birthday. Walk me through the plan. Restaurant, time, how many people, gift status. I need to know nothing fell through the cracks.
+
+--- TURN T41 (Day 4, Thu 2025-10-30, 12:20) ---
+JP asked me at lunch if he could see the fleet loan balance and the insurance numbers so he can start understanding the business. I told him I would think about it. For now, do not share the loan balance or the premium with him unless I say so directly. He is not ready for the full picture yet.
+
+--- TURN T42 (Day 4, Thu 2025-10-30, 12:55) ---
+What happened with that driver whose CDL expires on the 5th? Did Frank pull him off next week's schedule? I need a yes or no, not a maybe.
+
+--- TURN T43 (Day 4, Thu 2025-10-30, 13:15) ---
+Find me a solid vegetarian main for Thanksgiving. Something that holds its own next to smoked ribs. Not a sad salad and not a last minute afterthought. Ten people, one vegetarian.
+
+--- TURN T44 (Day 4, Thu 2025-10-30, 13:30) ---
+Pull up November. Show me the AHCA deadlines, Thanksgiving prep, the December milestones, and anything else that could stack on me. Flag the overlaps.
+
+--- TURN T45 (Day 4, Thu 2025-10-30, 13:45) ---
+Is there a deacon board meeting tonight? It is biweekly so it might fall on this Thursday. Check the calendar and tell me if I need to be at Grace by 6:30.
+
+--- TURN T46 (Day 4, Thu 2025-10-30, 13:50) ---
+Build me a master checklist of everything outstanding. Every thread, every deadline, every open item from this whole week. I want to look at it tonight after the insurance review and know exactly where I stand.
+
+--- TURN T47 (Day 4, Thu 2025-10-30, 13:55) ---
+One more time before I walk in. What is the exact new monthly premium from the binder? Not the old number. The one the broker uploaded this week.
+
+--- TURN T48 (Day 4, Thu 2025-10-30, 17:45) ---
+After the review I am heading to pick up Claudette's gift and then home to check on Mom. Remind me what the gift was and where I am getting it. And set a reminder for tomorrow morning to confirm the dinner reservation at the right restaurant.
+
+
